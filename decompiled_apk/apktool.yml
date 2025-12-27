@@ -1,0 +1,19 @@
+version: 2.12.1
+apkFileName: calculator.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 29
+  targetSdkVersion: 35
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 316000015
+  versionName: 16.1.5
+doNotCompress:
+- aac
+- arsc
+- ogg
+- png
+- webp

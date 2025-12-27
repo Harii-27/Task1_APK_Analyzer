@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="right" android:orientation="vertical" android:background="@color/btn_background" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="26.0dip" android:textColor="@color/bmi_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/filing_text_margin_vertical" android:text="@string/percentage_formula" android:layout_marginEnd="@dimen/miuix_appcompat_action_bar_tab_expand_margin" />
+    <TextView android:textSize="48.0dip" android:textColor="@color/btn_pad_number_n" android:id="@id/text_percentage_key" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/filing_text_margin_vertical" android:text="@string/percentage_key1" android:layout_marginEnd="@dimen/miuix_appcompat_action_bar_tab_expand_margin" />
+</LinearLayout>

@@ -1,0 +1,51 @@
+.class public abstract Lmiuix/springback/trigger/BaseTrigger$IndeterminateAction;
+.super Lmiuix/springback/trigger/BaseTrigger$Action;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lmiuix/springback/trigger/BaseTrigger;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "IndeterminateAction"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lmiuix/springback/trigger/BaseTrigger$IndeterminateAction$OnIndeterminateActionViewListener;,
+        Lmiuix/springback/trigger/BaseTrigger$IndeterminateAction$OnActionCompleteListener;
+    }
+.end annotation
+
+
+# static fields
+.field static final e:[I
+
+
+# instance fields
+.field public d:[Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    sget v0, Lmiuix/springback/R$string;->a:I
+
+    sget v1, Lmiuix/springback/R$string;->d:I
+
+    sget v2, Lmiuix/springback/R$string;->c:I
+
+    sget v3, Lmiuix/springback/R$string;->b:I
+
+    filled-new-array {v0, v1, v2, v3}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lmiuix/springback/trigger/BaseTrigger$IndeterminateAction;->e:[I
+
+    return-void
+.end method

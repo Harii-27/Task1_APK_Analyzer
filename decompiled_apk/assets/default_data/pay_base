@@ -1,0 +1,304 @@
+{
+  "data": [
+    {
+      "name": "上海",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 4279.0,
+        "max_base_3j": 21396.0,
+        "min_base_gjj": 2300.0,
+        "max_base_gjj": 21400.0
+      }
+    },
+    {
+      "name": "天津",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3364.0,
+        "max_base_3j": 16821.0,
+        "min_base_gjj": 2050.0,
+        "max_base_gjj": 24240.0
+      }
+    },
+    {
+      "name": "北京",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3387.0,
+        "max_base_3j": 25401.0,
+        "min_base_gjj": 2273.0,
+        "max_base_gjj": 25401.0
+      }
+    },
+    {
+      "name": "广东",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 2100.0,
+        "max_base_3j": 99999.0,
+        "min_base_gjj": 2100.0,
+        "max_base_gjj": 24654.0
+      }
+    },
+    {
+      "name": "江苏",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3125.0,
+        "max_base_3j": 19935.0,
+        "min_base_gjj": 1890.0,
+        "max_base_gjj": 25300.0
+      }
+    },
+    {
+      "name": "浙江",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3055.0,
+        "max_base_3j": 15276.0,
+        "min_base_gjj": 2010.0,
+        "max_base_gjj": 24311.0
+      }
+    },
+    {
+      "name": "山东",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3510.0,
+        "max_base_3j": 17550.0,
+        "min_base_gjj": 1910.0,
+        "max_base_gjj": 17550.0
+      }
+    },
+    {
+      "name": "贵州",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3227.45,
+        "max_base_3j": 16137.25,
+        "min_base_gjj": 1400.0,
+        "max_base_gjj": 33750.0
+      }
+    },
+    {
+      "name": "陕西",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3372.0,
+        "max_base_3j": 19443.0,
+        "min_base_gjj": 1680.0,
+        "max_base_gjj": 19443.0
+      }
+    },
+    {
+      "name": "新疆",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3019.0,
+        "max_base_3j": 15096.0,
+        "min_base_gjj": 1620.0,
+        "max_base_gjj": 15399.0
+      }
+    },
+    {
+      "name": "福建",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 1800.0,
+        "max_base_3j": 18783.24,
+        "min_base_gjj": 1650.0,
+        "max_base_gjj": 18783.0
+      }
+    },
+    {
+      "name": "河北",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3028.3,
+        "max_base_3j": 99999.0,
+        "min_base_gjj": 3308.0,
+        "max_base_gjj": 16539.0
+      }
+    },
+    {
+      "name": "内蒙古",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 2810.65,
+        "max_base_3j": 14052.0,
+        "min_base_gjj": 1760.0,
+        "max_base_gjj": 15498.0
+      }
+    },
+    {
+      "name": "山西",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3077.0,
+        "max_base_3j": 15387.0,
+        "min_base_gjj": 1625.0,
+        "max_base_gjj": 16206.0
+      }
+    },
+    {
+      "name": "甘肃",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3287.0,
+        "max_base_3j": 16431.0,
+        "min_base_gjj": 1620.0,
+        "max_base_gjj": 18071.49
+      }
+    },
+    {
+      "name": "河南",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3524.3,
+        "max_base_3j": 17621.5,
+        "min_base_gjj": 3524.0,
+        "max_base_gjj": 17625.0
+      }
+    },
+    {
+      "name": "湖南",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 2695.0,
+        "max_base_3j": 13473.0,
+        "min_base_gjj": 1580.0,
+        "max_base_gjj": 31950.0
+      }
+    },
+    {
+      "name": "云南",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3676.0,
+        "max_base_3j": 18378.0,
+        "min_base_gjj": 1570.0,
+        "max_base_gjj": 19088.0
+      }
+    },
+    {
+      "name": "湖北",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3399.6,
+        "max_base_3j": 19920.9,
+        "min_base_gjj": 1750.0,
+        "max_base_gjj": 29881.25
+      }
+    },
+    {
+      "name": "辽宁",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 66.0,
+        "max_base_3j": 99999.0,
+        "min_base_gjj": 1620.0,
+        "max_base_gjj": 18545.0
+      }
+    },
+    {
+      "name": "江西",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 2807.0,
+        "max_base_3j": 15774.0,
+        "min_base_gjj": 1083.0,
+        "max_base_gjj": 16450.0
+      }
+    },
+    {
+      "name": "安徽",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3396.35,
+        "max_base_3j": 16981.74,
+        "min_base_gjj": 1520.0,
+        "max_base_gjj": 20172.0
+      }
+    },
+    {
+      "name": "重庆",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3664.0,
+        "max_base_3j": 18318.0,
+        "min_base_gjj": 1500.0,
+        "max_base_gjj": 18318.0
+      }
+    },
+    {
+      "name": "四川",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 2388.0,
+        "max_base_3j": 17908.0,
+        "min_base_gjj": 1500.0,
+        "max_base_gjj": 22302.0
+      }
+    },
+    {
+      "name": "青海",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3827.0,
+        "max_base_3j": 19134.0,
+        "min_base_gjj": 3827.0,
+        "max_base_gjj": 19134.0
+      }
+    },
+    {
+      "name": "吉林",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3606.8,
+        "max_base_3j": 18410.0,
+        "min_base_gjj": 2000.0,
+        "max_base_gjj": 21485.0
+      }
+    },
+    {
+      "name": "黑龙江",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 2787.0,
+        "max_base_3j": 15645.75,
+        "min_base_gjj": 1680.0,
+        "max_base_gjj": 14601.0
+      }
+    },
+    {
+      "name": "宁夏",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3392.0,
+        "max_base_3j": 16957.0,
+        "min_base_gjj": 1660.0,
+        "max_base_gjj": 17025.0
+      }
+    },
+    {
+      "name": "海南",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3453.0,
+        "max_base_3j": 17265.0,
+        "min_base_gjj": 1430.0,
+        "max_base_gjj": 17010.0
+      }
+    },
+    {
+      "name": "广西",
+      "date": "2018-12-01",
+      "base": {
+        "min_base_3j": 3080.0,
+        "max_base_3j": 15399.0,
+        "min_base_gjj": 1680.0,
+        "max_base_gjj": 18870.0
+      }
+    }
+  ]
+}
